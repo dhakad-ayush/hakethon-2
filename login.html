@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Arogya Sparsham</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body class="login-signup-page">
+
+    <div class="container">
+        <div class="header">
+            <h1>Welcome Back!</h1>
+            <p>Please select your role and login to continue.</p>
+        </div>
+
+        <form id="login-form">
+            <div class="role-selector">
+                <button type="button" class="role-btn active" data-role="patient">
+                    <i class="fas fa-user"></i> Patient
+                </button>
+                <button type="button" class="role-btn" data-role="doctor">
+                    <i class="fas fa-user-md"></i> Doctor
+                </button>
+            </div>
+            <input type="hidden" id="userRole" name="role" value="patient">
+
+            <div class="input-group">
+                <label for="login-id">Phone Number / ID</label>
+                <input type="text" id="login-id" required>
+            </div>
+            <div class="input-group">
+                <label for="login-password">Password / PIN</label>
+                <input type="password" id="login-password" required>
+            </div>
+            <button type="submit" class="btn">Login</button>
+        </form>
+
+        <div class="switch-form">
+            Don't have an account? <a href="signup.html">Sign Up</a>
+        </div>
+        
+        <p class="footer-text">A step towards SDG 3: Good Health and Well-being.</p>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

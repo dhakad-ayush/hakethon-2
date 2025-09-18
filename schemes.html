@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Schemes - Arogya Sparsham</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body class="dashboard-layout">
+
+    <div class="sidebar">
+        <div class="logo">
+            <h2>Arogya S.</h2>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="dashboard.html"><i class="fas fa-tachometer-alt"></i><span>Dashboard</span></a></li>
+            <li><a href="profile.html"><i class="fas fa-user"></i><span>Profile</span></a></li>
+            <li><a href="records.html"><i class="fas fa-file-medical"></i><span>My Records</span></a></li>
+            <li><a href="find-hospital.html"><i class="fas fa-hospital"></i><span>Find Hospital</span></a></li>
+            <li class="active"><a href="schemes.html"><i class="fas fa-hands-helping"></i><span>Schemes</span></a></li>
+            <li><a href="support.html"><i class="fas fa-life-ring"></i><span>Support</span></a></li>
+        </ul>
+        <div class="logout">
+             <a href="login.html"><i class="fas fa-sign-out-alt"></i><span>Logout</span></a>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <div class="header-title">
+                <h1>Government Health Schemes</h1>
+                <p>Information on health schemes for you and your family.</p>
+            </div>
+             <div class="user-info">
+                <i class="fas fa-bell"></i>
+                <img src="https://i.pravatar.cc/150?img=12" alt="User Avatar">
+            </div>
+        </header>
+
+        <main class="schemes-content">
+            <div class="schemes-grid">
+                <div class="scheme-card">
+                    <div class="scheme-header">
+                        <img src="https://i.ibb.co/3W8w587/kerala-gov.png" alt="Kerala Gov Logo">
+                        <h3>Aawaz Health Insurance Scheme</h3>
+                    </div>
+                    <p class="scheme-description">A dedicated health insurance scheme for migrant workers in Kerala.</p>
+                    <div class="scheme-details">
+                        <h4>Key Benefits:</h4>
+                        <ul class="benefits-list">
+                            <li><i class="fas fa-check-circle"></i>Free treatment up to ₹15,000.</li>
+                            <li><i class="fas fa-check-circle"></i>Accidental death coverage of ₹2 lakh.</li>
+                        </ul>
+                        <h4>Eligibility:</h4>
+                        <p>Registered migrant workers in Kerala aged 18-60.</p>
+                    </div>
+                    <div class="scheme-actions">
+                        <button class="btn-secondary check-eligibility-btn">Check Eligibility</button>
+                        <a href="https://cims.kerala.gov.in/index.php/auth/login" target="_blank" class="btn-primary">Learn More</a>
+                    </div>
+                    <span class="scheme-tag state-scheme">State Scheme</span>
+                </div>
+
+                <div class="scheme-card">
+                    <div class="scheme-header">
+                        <img src="https://i.ibb.co/b3bWy2n/ayushman-bharat.png" alt="Ayushman Bharat Logo">
+                        <h3>Ayushman Bharat (PM-JAY)</h3>
+                    </div>
+                    <p class="scheme-description">A flagship national health protection scheme to cover poor and vulnerable families.</p>
+                     <div class="scheme-details">
+                        <h4>Key Benefits:</h4>
+                        <ul class="benefits-list">
+                            <li><i class="fas fa-check-circle"></i>Health cover of ₹5 lakh per family per year.</li>
+                            <li><i class="fas fa-check-circle"></i>Cashless treatment at public and private hospitals.</li>
+                        </ul>
+                        <h4>Eligibility:</h4>
+                        <p>Based on SECC 2011 data. Check eligibility online.</p>
+                    </div>
+                    <div class="scheme-actions">
+                        <button class="btn-secondary check-eligibility-btn">Check Eligibility</button>
+                        <a href="https://beneficiary.nha.gov.in/" target="_blank" class="btn-primary">Learn More</a>
+                    </div>
+                    <span class="scheme-tag national-scheme">National Scheme</span>
+                </div>
+            </div>
+        </main>
+        </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

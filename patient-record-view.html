@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Record - Arogya Sparsham</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body class="dashboard-layout">
+
+    <div class="sidebar">
+        <div class="logo">
+            <h2>Arogya S.</h2>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="doctor-dashboard.html"><i class="fas fa-tachometer-alt"></i><span>Dashboard</span></a></li>
+            <li class="active"><a href="patient-record-view.html"><i class="fas fa-users"></i><span>My Patients</span></a></li>
+            <li><a href="#"><i class="fas fa-calendar-alt"></i><span>Schedule</span></a></li>
+            <li><a href="#"><i class="fas fa-envelope"></i><span>Messages</span></a></li>
+            <li><a href="#"><i class="fas fa-user-md"></i><span>My Profile</span></a></li>
+        </ul>
+        <div class="logout">
+             <a href="login.html"><i class="fas fa-sign-out-alt"></i><span>Logout</span></a>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <div class="header-title">
+                <h1>Patient Health Record</h1>
+                <p>Viewing complete medical history for a patient.</p>
+            </div>
+             <div class="user-info">
+                <i class="fas fa-bell"></i>
+                <img src="https://i.pravatar.cc/150?img=49" alt="Doctor Avatar">
+            </div>
+        </header>
+
+        <main>
+            <div class="patient-banner card">
+                <div class="patient-avatar">
+                    <img src="https://i.pravatar.cc/150?img=12" alt="Patient Avatar">
+                </div>
+                <div class="patient-info">
+                    <h2>Sameer Kumar</h2>
+                    <p><strong>Health ID:</strong> AS-843921</p>
+                    <div class="patient-meta">
+                        <span><i class="fas fa-birthday-cake"></i> 30 years</span>
+                        <span><i class="fas fa-venus-mars"></i> Male</span>
+                    </div>
+                </div>
+                <button class="btn"><i class="fas fa-plus-circle"></i> Add Record</button>
+            </div>
+
+            <div class="patient-vitals">
+                <div class="vital-item"><span>Blood Group</span><strong>O+</strong></div>
+                <div class="vital-item"><span>Height</span><strong>175 cm</strong></div>
+                <div class="vital-item"><span>Weight</span><strong>72 kg</strong></div>
+                <div class="vital-item alert"><span>Allergies</span><strong>Penicillin</strong></div>
+            </div>
+
+            <div class="card patient-records-main">
+                <div class="record-tabs">
+                    <button class="tab-btn active" data-tab="timeline">Timeline</button>
+                    <button class="tab-btn" data-tab="documents">Documents</button>
+                    <button class="tab-btn" data-tab="notes">Doctor's Notes</button>
+                </div>
+
+                <div class="tab-content active" id="timeline">
+                    <ul class="timeline-list">
+                        <li class="timeline-item">
+                            <div class="timeline-icon"><i class="fas fa-prescription"></i></div>
+                            <div class="timeline-content">
+                                <h4>New Prescription Added</h4>
+                                <p>Prescribed Paracetamol for fever.</p>
+                                <span class="timeline-date">Sep 18, 2025</span>
+                            </div>
+                        </li>
+                        <li class="timeline-item">
+                            <div class="timeline-icon"><i class="fas fa-vial"></i></div>
+                            <div class="timeline-content">
+                                <h4>Lab Report Uploaded</h4>
+                                <p>Blood Test Results - All values normal.</p>
+                                <span class="timeline-date">Sep 17, 2025</span>
+                            </div>
+                        </li>
+                         <li class="timeline-item">
+                            <div class="timeline-icon"><i class="fas fa-stethoscope"></i></div>
+                            <div class="timeline-content">
+                                <h4>Consultation with Dr. Anjali Nair</h4>
+                                <p>Patient reported mild fever and headache.</p>
+                                <span class="timeline-date">Sep 15, 2025</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="tab-content" id="documents">
+                    <div class="record-list">
+                         <div class="record-item" data-category="prescription">
+                            <div class="record-icon"><i class="fas fa-prescription-bottle-alt"></i></div>
+                            <div class="record-details"><h4>Dr. Sharma's Prescription</h4><p>General Checkup</p></div>
+                            <div class="record-date">Sep 18, 2025</div>
+                            <div class="record-actions"><button class="view-btn"><i class="fas fa-eye"></i> View</button><button class="download-btn"><i class="fas fa-download"></i></button></div>
+                        </div>
+                        <div class="record-item" data-category="report">
+                            <div class="record-icon"><i class="fas fa-vial"></i></div>
+                            <div class="record-details"><h4>Blood Test Report</h4><p>Apollo Diagnostics</p></div>
+                            <div class="record-date">Sep 17, 2025</div>
+                            <div class="record-actions"><button class="view-btn"><i class="fas fa-eye"></i> View</button><button class="download-btn"><i class="fas fa-download"></i></button></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="notes">
+                    <div class="notes-container">
+                        <div class="add-note-form">
+                            <h4>Add New Note</h4>
+                            <textarea id="new-note-textarea" placeholder="Start typing your clinical notes here..."></textarea>
+                            <button id="add-note-btn" class="btn">Save Note</button>
+                        </div>
+                        <div class="past-notes-list" id="past-notes-list">
+                            <h4>Past Notes</h4>
+                            <div class="note-item">
+                                <p>Patient reported mild fever and headache. Advised rest and prescribed Paracetamol. Follow-up in 3 days if symptoms persist.</p>
+                                <div class="note-meta">
+                                    <span>Dr. Anjali Nair</span>
+                                    <span>Sep 15, 2025</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

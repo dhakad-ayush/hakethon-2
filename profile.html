@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - Arogya Sparsham</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body class="dashboard-layout">
+
+    <div class="sidebar">
+        <div class="logo">
+            <h2>Arogya S.</h2>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="dashboard.html"><i class="fas fa-tachometer-alt"></i><span>Dashboard</span></a></li>
+            <li class="active"><a href="profile.html"><i class="fas fa-user"></i><span>Profile</span></a></li>
+            <li><a href="records.html"><i class="fas fa-file-medical"></i><span>My Records</span></a></li>
+            <li><a href="find-hospital.html"><i class="fas fa-hospital"></i><span>Find Hospital</span></a></li>
+            <li><a href="schemes.html"><i class="fas fa-hands-helping"></i><span>Schemes</span></a></li>
+            <li><a href="support.html"><i class="fas fa-life-ring"></i><span>Support</span></a></li>
+        </ul>
+        <div class="logout">
+             <a href="login.html"><i class="fas fa-sign-out-alt"></i><span>Logout</span></a>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <div class="header-title">
+                <h1>My Profile</h1>
+                <p>Manage your personal, contact, and medical information.</p>
+            </div>
+            <div class="user-info">
+                <i class="fas fa-bell"></i>
+                <img src="https://i.pravatar.cc/150?img=12" alt="User Avatar">
+            </div>
+        </header>
+
+        <main class="profile-content">
+            <div class="profile-grid">
+                <div class="profile-summary-card">
+                    <div class="profile-image">
+                        <img src="https://i.pravatar.cc/150?img=12" alt="Profile Picture">
+                    </div>
+                    <h2 id="profile-name">Sameer Kumar</h2>
+                    <p id="profile-id">Health ID: AS-843921</p>
+                    <button class="upload-photo-btn"><i class="fas fa-camera"></i> Change Photo</button>
+                </div>
+
+                <div class="profile-details-card">
+                    <div class="card-header">
+                        <h3>Profile Information</h3>
+                        <button id="edit-profile-btn" class="edit-btn"><i class="fas fa-pencil-alt"></i> Edit Profile</button>
+                    </div>
+                    <div class="profile-tabs">
+                        <button class="tab-btn active" data-tab="personal">Personal</button>
+                        <button class="tab-btn" data-tab="contact">Contact</button>
+                        <button class="tab-btn" data-tab="medical">Medical</button>
+                    </div>
+
+                    <div class="tab-content active" id="personal">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fullName">Full Name</label>
+                                <input type="text" id="fullName" value="Sameer Kumar" readonly>
+                            </div>
+                            <div class="form-group">
+                                <label for="dob">Date of Birth</label>
+                                <input type="text" id="dob" value="15-Aug-1995" readonly>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="gender">Gender</label>
+                                <input type="text" id="gender" value="Male" readonly>
+                            </div>
+                            <div class="form-group">
+                                <label for="bloodGroup">Blood Group</label>
+                                <input type="text" id="bloodGroup" value="O+" readonly>
+                            </div>
+                        </div>
+                         <div class="form-group">
+                            <label for="aadhaar">Aadhaar Number</label>
+                            <input type="text" id="aadhaar" value="XXXX-XXXX-1234" readonly>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="contact">
+                         <div class="form-row">
+                             <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="text" id="phone" value="+91-9876543210" readonly>
+                            </div>
+                             <div class="form-group">
+                                <label for="emergencyContact">Emergency Contact</label>
+                                <input type="text" id="emergencyContact" value="+91-9988776655" readonly>
+                            </div>
+                         </div>
+                         <div class="form-group">
+                            <label for="address">Address</label>
+                            <input type="text" id="address" value="123, Labour Camp, Ernakulam, Kerala" readonly>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-content" id="medical">
+                        <div class="form-group">
+                            <label for="allergies">Allergies</label>
+                            <input type="text" id="allergies" value="Dust, Penicillin" readonly>
+                        </div>
+                        <div class="form-group">
+                            <label for="chronicConditions">Chronic Conditions</label>
+                            <input type="text" id="chronicConditions" value="None" readonly>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

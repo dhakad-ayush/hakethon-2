@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Dashboard - Arogya Sparsham</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body class="dashboard-layout">
+
+    <div class="sidebar">
+        <div class="logo">
+            <h2>Arogya S.</h2>
+        </div>
+        <ul class="nav-menu">
+            <li class="active"><a href="doctor-dashboard.html"><i class="fas fa-tachometer-alt"></i><span>Dashboard</span></a></li>
+            <li><a href="patient-record-view.html"><i class="fas fa-users"></i><span>My Patients</span></a></li>
+            <li><a href="#"><i class="fas fa-calendar-alt"></i><span>Schedule</span></a></li>
+            <li><a href="#"><i class="fas fa-envelope"></i><span>Messages</span></a></li>
+            <li><a href="#"><i class="fas fa-user-md"></i><span>My Profile</span></a></li>
+        </ul>
+        <div class="logout">
+             <a href="login.html"><i class="fas fa-sign-out-alt"></i><span>Logout</span></a>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <div class="header-title">
+                <h1>Doctor's Dashboard</h1>
+                <p>Welcome back, Dr. Anjali Nair!</p>
+            </div>
+             <div class="user-info">
+                <i class="fas fa-bell"></i>
+                <img src="https://i.pravatar.cc/150?img=49" alt="Doctor Avatar">
+            </div>
+        </header>
+
+        <main>
+            <div class="card-container">
+                <div class="card summary-card">
+                    <div class="card-icon" style="background-color: #e0f7fa;">
+                        <i class="fas fa-calendar-day" style="color: #00796b;"></i>
+                    </div>
+                    <div class="card-text">
+                        <h3>Today's Appointments</h3>
+                        <p>14</p>
+                    </div>
+                </div>
+                <div class="card summary-card">
+                    <div class="card-icon" style="background-color: #e3f2fd;">
+                        <i class="fas fa-user-injured" style="color: #1e88e5;"></i>
+                    </div>
+                    <div class="card-text">
+                        <h3>Total Patients</h3>
+                        <p>285</p>
+                    </div>
+                </div>
+                 <div class="card summary-card">
+                    <div class="card-icon" style="background-color: #fff3e0;">
+                        <i class="fas fa-file-export" style="color: #f57c00;"></i>
+                    </div>
+                    <div class="card-text">
+                        <h3>Pending Reviews</h3>
+                        <p>3 Reports</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="doctor-dashboard-grid">
+                <div class="card appointments-list-card">
+                    <h3>Upcoming Appointments</h3>
+                    <div class="appointment-list">
+                        <a href="patient-record-view.html" class="appointment-link">
+                            <div class="appointment-item">
+                                <img src="https://i.pravatar.cc/150?img=12" alt="Patient">
+                                <div class="appointment-details">
+                                    <h4>Sameer Kumar</h4>
+                                    <p>10:00 AM - Follow-up</p>
+                                </div>
+                                <button class="view-patient-btn">View</button>
+                            </div>
+                        </a>
+                        <a href="patient-record-view.html" class="appointment-link">
+                            <div class="appointment-item">
+                                <img src="https://i.pravatar.cc/150?img=32" alt="Patient">
+                                <div class="appointment-details">
+                                    <h4>Rina Devi</h4>
+                                    <p>10:30 AM - General Checkup</p>
+                                </div>
+                                <button class="view-patient-btn">View</button>
+                            </div>
+                        </a>
+                         <a href="patient-record-view.html" class="appointment-link">
+                             <div class="appointment-item">
+                                <img src="https://i.pravatar.cc/150?img=15" alt="Patient">
+                                <div class="appointment-details">
+                                    <h4>Manoj Singh</h4>
+                                    <p>11:00 AM - Blood Pressure</p>
+                                </div>
+                                <button class="view-patient-btn">View</button>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="card patient-search-card">
+                    <h3>Quick Patient Search</h3>
+                    <p>Find a patient by name or Health ID.</p>
+                    <form id="patient-search-form">
+                        <div class="search-input-wrapper">
+                             <i class="fas fa-search"></i>
+                            <input type="text" id="patientSearchInput" placeholder="e.g., Sameer Kumar or AS-843921">
+                        </div>
+                        <button type="submit" class="btn">Search</button>
+                    </form>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

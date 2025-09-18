@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - Arogya Sparsham</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body class="dashboard-layout">
+
+    <div class="sidebar">
+        <div class="logo">
+            <h2>Arogya S.</h2>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="dashboard.html"><i class="fas fa-tachometer-alt"></i><span>Dashboard</span></a></li>
+            <li><a href="profile.html"><i class="fas fa-user"></i><span>Profile</span></a></li>
+            <li><a href="records.html"><i class="fas fa-file-medical"></i><span>My Records</span></a></li>
+            <li><a href="find-hospital.html"><i class="fas fa-hospital"></i><span>Find Hospital</span></a></li>
+            <li><a href="schemes.html"><i class="fas fa-hands-helping"></i><span>Schemes</span></a></li>
+            <li class="active"><a href="support.html"><i class="fas fa-life-ring"></i><span>Support</span></a></li>
+        </ul>
+        <div class="logout">
+             <a href="login.html"><i class="fas fa-sign-out-alt"></i><span>Logout</span></a>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <div class="header-title">
+                <h1>Help & Support</h1>
+                <p>We are here to help. Find answers or contact us directly.</p>
+            </div>
+             <div class="user-info">
+                <i class="fas fa-bell"></i>
+                <img src="https://i.pravatar.cc/150?img=12" alt="User Avatar">
+            </div>
+        </header>
+
+        <main class="support-content">
+            <div class="support-grid">
+               <div class="support-contact-column">
+                    <div class="card contact-info-card">
+                        <h3>Contact Information</h3>
+                        <ul>
+                            <li><i class="fas fa-phone-alt"></i> <span>+91-484-298-XXXX</span></li>
+                            <li><i class="fas fa-envelope"></i> <span>support@arogyasparsham.gov</span></li>
+                            <li><i class="fas fa-clock"></i> <span>Mon-Sat, 9:00 AM - 6:00 PM</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="card chat-bot-card">
+                        <h3>Chat with our Assistant</h3>
+                        <div class="chat-window" id="chat-window">
+                            <div class="chat-message bot-message">
+                                <img src="https://i.ibb.co/cNWJ01N/bot-avatar.png" alt="Bot" class="bot-avatar">
+                                <div class="message-bubble">
+                                    Hello! I'm the Arogya Sparsham assistant. How can I help you? Please select an option below.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="chat-options">
+                            <button class="chat-option-btn">How do I upload a record?</button>
+                            <button class="chat-option-btn">How to edit my profile?</button>
+                            <button class="chat-option-btn">Is my data secure?</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-column">
+                    <div class="card faq-container">
+                        <h3>Frequently Asked Questions</h3>
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                How do I upload a new medical record?
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Go to the "My Records" page and click the "+ Upload Record" button. You can then select the file from your phone or computer to upload.</p>
+                            </div>
+                        </div>
+                         <div class="faq-item">
+                            <div class="faq-question">
+                                How can I edit my personal details?
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Navigate to the "Profile" page from the sidebar. Click the "Edit Profile" button, make your changes, and then click "Save Changes".</p>
+                            </div>
+                        </div>
+                         <div class="faq-item">
+                            <div class="faq-question">
+                                Is my personal and medical data safe?
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Yes, absolutely. We use industry-standard encryption to protect all your data. Your information is secure and confidential.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

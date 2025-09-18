@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Arogya Sparsham</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body class="login-signup-page">
+
+    <div class="container">
+        <div class="header">
+            <h1>Create Account</h1>
+            <p>Your Health, Your Record. Always with you.</p>
+        </div>
+
+        <form id="signup-form">
+            <div class="role-selector">
+                <button type="button" class="role-btn active" data-role="patient">
+                    <i class="fas fa-user"></i> I am a Patient
+                </button>
+                <button type="button" class="role-btn" data-role="doctor">
+                    <i class="fas fa-user-md"></i> I am a Doctor
+                </button>
+            </div>
+            <input type="hidden" id="userRole" name="role" value="patient">
+
+            <div class="input-group">
+                <label for="signup-name">Full Name</label>
+                <input type="text" id="signup-name" required>
+            </div>
+            <div class="input-group">
+                <label for="signup-phone">Phone Number</label>
+                <input type="tel" id="signup-phone" required>
+            </div>
+            <div class="input-group">
+                <label for="signup-password">Create Password / PIN</label>
+                <input type="password" id="signup-password" required>
+            </div>
+            <button type="submit" class="btn">Create Account</button>
+        </form>
+
+        <div class="switch-form">
+            Already have an account? <a href="login.html">Login</a>
+        </div>
+
+        <p class="footer-text">A step towards SDG 3: Good Health and Well-being.</p>
+    </div>
+    
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,1479 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* --- Body and Background Styling --- */
+body {
+    font-family: 'Poppins', sans-serif;
+    /* New attractive background */
+    background: #eaf6f6;
+    background-image: 
+        radial-gradient(at 40% 20%, hsla(167, 76%, 66%, 1) 0px, transparent 50%),
+        radial-gradient(at 80% 0%, hsla(198, 80%, 70%, 1) 0px, transparent 50%),
+        radial-gradient(at 0% 50%, hsla(174, 78%, 68%, 1) 0px, transparent 50%),
+        radial-gradient(at 80% 50%, hsla(180, 84%, 62%, 1) 0px, transparent 50%),
+        radial-gradient(at 0% 100%, hsla(196, 75%, 75%, 1) 0px, transparent 50%),
+        radial-gradient(at 80% 100%, hsla(160, 78%, 65%, 1) 0px, transparent 50%),
+        radial-gradient(at 0% 0%, hsla(180, 88%, 78%, 1) 0px, transparent 50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden; /* Prevents scrollbars from background elements */
+}
+
+/* --- The Main Form Container with Glass Effect --- */
+.container {
+    /* Glassmorphism Effect */
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.container:hover {
+    transform: scale(1.02);
+}
+
+/* --- Header Styling --- */
+.header {
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    color: #004d40; /* A darker, richer green */
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #444;
+    font-size: 15px;
+}
+
+/* --- Input Fields Styling --- */
+.input-group {
+    margin-bottom: 22px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+}
+
+.input-group input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 16px;
+    border: 1px solid transparent;
+    background-color: rgba(230, 245, 245, 0.8);
+    border-radius: 10px;
+    font-size: 15px;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+/* Highlight effect on click/focus */
+.input-group input:focus {
+    outline: none;
+    border-color: #00796b;
+    background-color: #fff;
+    box-shadow: 0 0 0 4px rgba(0, 121, 107, 0.1);
+}
+
+/* --- Button Styling --- */
+.btn {
+    background: linear-gradient(90deg, #00796b, #004d40);
+    color: white;
+    border: none;
+    padding: 15px;
+    width: 100%;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+    box-shadow: 0 4px 15px rgba(0, 77, 64, 0.2);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 77, 64, 0.3);
+}
+
+.btn:active {
+    transform: translateY(-1px);
+    box-shadow: 0 3px 10px rgba(0, 77, 64, 0.3);
+}
+
+/* --- Link to Switch Forms (Login/Signup) --- */
+.switch-form {
+    margin-top: 25px;
+    font-size: 14px;
+    color: #555;
+}
+
+.switch-form a {
+    color: #00796b;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.switch-form a:hover {
+    color: #004d40;
+    text-decoration: underline;
+}
+
+/* --- Footer Text --- */
+.footer-text {
+    margin-top: 25px;
+    font-size: 12px;
+    color: #888;
+}
+
+/* dashboard */
+
+:root {
+    --primary-color: #00796b;
+    --dark-primary: #004d40;
+    --light-bg: #f0f4f8;
+    --text-color: #333;
+    --text-light: #666;
+    --white: #ffffff;
+    --shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    background-color: var(--light-bg);
+}
+
+/* --- Sidebar --- */
+.sidebar {
+      height: 100vh;
+    background: var(--dark-primary);
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    position: fixed; /* This is what causes the overlap */
+    left: 0;
+    top: 0;
+    z-index: 100; /* Keeps sidebar on top */
+    transition: width 0.3s;
+}
+
+.sidebar .logo {
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar .logo h2 {
+    font-weight: 700;
+}
+
+.sidebar .nav-menu {
+    flex-grow: 1;
+    list-style: none;
+    padding: 20px 0;
+}
+
+.sidebar .nav-menu li a {
+    display: flex;
+    align-items: center;
+    padding: 15px 25px;
+    color: var(--white);
+    text-decoration: none;
+    transition: background 0.3s, padding-left 0.3s;
+}
+
+.sidebar .nav-menu li a i {
+    margin-right: 15px;
+    font-size: 18px;
+    width: 20px;
+    text-align: center;
+}
+
+.sidebar .nav-menu li.active a,
+.sidebar .nav-menu li a:hover {
+    background: var(--primary-color);
+    padding-left: 30px;
+    border-right: 4px solid #4db6ac;
+}
+
+.sidebar .logout {
+    padding: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar .logout a {
+    color: var(--white);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+.sidebar .logout a i {
+    margin-right: 15px;
+}
+
+/* --- Main Content --- */
+.main-content {
+    margin-left: 250px;
+    width: calc(100% - 250px);
+    padding: 25px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+header .header-title h1 {
+    font-size: 28px;
+    color: var(--text-color);
+    font-weight: 600;
+}
+header .header-title p {
+    color: var(--text-light);
+    font-size: 18px;
+}
+
+header .user-info {
+    display: flex;
+    align-items: center;
+}
+
+header .user-info i {
+    font-size: 22px;
+    margin-right: 20px;
+    color: var(--text-light);
+    cursor: pointer;
+}
+
+header .user-info img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* --- Cards --- */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: var(--white);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+}
+
+.summary-card {
+    display: flex;
+    align-items: center;
+}
+
+.summary-card .card-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 20px;
+}
+
+.summary-card .card-icon i {
+    font-size: 24px;
+}
+
+.summary-card .card-text h3 {
+    color: var(--text-light);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.summary-card .card-text p {
+    color: var(--text-color);
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* --- Quick Actions --- */
+.quick-actions h2, .recent-activity h2 {
+    font-size: 20px;
+    color: var(--text-color);
+    margin-bottom: 20px;
+}
+
+.actions-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+}
+
+.action-card {
+    background: var(--white);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: var(--shadow);
+}
+
+.action-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.action-card i {
+    font-size: 32px;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.action-card p {
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.action-card.sos i {
+    color: #d32f2f; /* Red for emergency */
+}
+
+/* --- Recent Activity --- */
+.recent-activity {
+    margin-top: 30px;
+    background: var(--white);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+}
+
+.recent-activity ul {
+    list-style: none;
+}
+
+.recent-activity ul li {
+    display: flex;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+.recent-activity ul li:last-child {
+    border-bottom: none;
+}
+
+.activity-icon {
+    width: 40px;
+    height: 40px;
+    background: #e0f2f1;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    color: var(--primary-color);
+}
+
+.activity-details p {
+    color: var(--text-color);
+}
+.activity-details span {
+    font-size: 12px;
+    color: var(--text-light);
+}
+
+/* --- Records Page Styles --- */
+
+.records-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    padding: 15px 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: var(--shadow);
+}
+
+.filter-buttons .filter-btn {
+    background: none;
+    border: 1px solid #ddd;
+    padding: 8px 16px;
+    border-radius: 20px;
+    margin-right: 10px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.filter-buttons .filter-btn:hover {
+    background: #e0f2f1;
+    border-color: var(--primary-color);
+}
+
+.filter-buttons .filter-btn.active {
+    background: var(--primary-color);
+    color: #fff;
+    border-color: var(--primary-color);
+}
+
+.search-and-add {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.search-and-add input {
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 250px;
+}
+
+.add-new-btn {
+    background: var(--dark-primary);
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+    transition: background 0.3s;
+}
+
+.add-new-btn:hover {
+    background: var(--primary-color);
+}
+
+.record-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.record-item {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    padding: 15px 20px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.record-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.record-item .record-icon {
+    font-size: 24px;
+    color: var(--primary-color);
+    margin-right: 20px;
+    width: 50px;
+    height: 50px;
+    background-color: #e0f2f1;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.record-item .record-details {
+    flex-grow: 1;
+}
+
+.record-item .record-details h4 {
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.record-item .record-details p {
+    font-size: 14px;
+    color: var(--text-light);
+}
+
+.record-item .record-date {
+    color: var(--text-light);
+    font-weight: 500;
+    margin-right: 30px;
+}
+
+.record-item .record-actions button {
+    background: none;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 8px 12px;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: all 0.3s ease;
+}
+
+.record-item .record-actions .view-btn {
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+.record-item .record-actions .view-btn:hover {
+    background: var(--primary-color);
+    color: #fff;
+}
+
+.record-item .record-actions .download-btn:hover {
+    background: #f0f0f0;
+}
+
+/* --- Modal Styles --- */
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.6);
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 10% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 600px;
+    border-radius: 10px;
+    position: relative;
+    animation: fadeIn 0.3s;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: scale(0.9);}
+    to {opacity: 1; transform: scale(1);}
+}
+
+.close-btn {
+    color: #aaa;
+    position: absolute;
+    top: 10px;
+    right: 25px;
+    font-size: 35px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: black;
+}
+
+/* --- Profile Page Styles --- */
+
+.profile-grid {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 25px;
+}
+
+.profile-summary-card, .profile-details-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+}
+
+.profile-summary-card {
+    text-align: center;
+}
+
+.profile-summary-card .profile-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    overflow: hidden;
+    border: 5px solid #e0f2f1;
+}
+
+.profile-summary-card .profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-summary-card h2 {
+    color: var(--text-color);
+    margin-bottom: 5px;
+}
+
+.profile-summary-card p {
+    color: var(--text-light);
+    margin-bottom: 20px;
+}
+
+.upload-photo-btn {
+    width: 100%;
+    padding: 10px;
+    background: #f0f4f8;
+    border: 1px dashed #ccc;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.profile-details-card .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.card-header h3 {
+    color: var(--text-color);
+}
+
+.card-header .edit-btn {
+    background: var(--primary-color);
+    color: #fff;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.3s;
+}
+.card-header .edit-btn.save-mode {
+    background: #4CAF50; /* Green color for save mode */
+}
+
+.profile-tabs {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.tab-btn {
+    padding: 10px 20px;
+    border: none;
+    background: #f0f4f8;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.tab-btn.active {
+    background: var(--dark-primary);
+    color: #fff;
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-row .form-group {
+    width: 50%;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: var(--text-light);
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fafafa;
+    color: #333;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+/* Style for when inputs are editable */
+.form-group input:not([readonly]) {
+    background: #fff;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 4px rgba(0, 121, 107, 0.1);
+}
+
+/* --- Find Hospital Page Styles --- */
+
+.search-bar-container {
+    background: #fff;
+    padding: 15px 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: var(--shadow);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.search-input-wrapper {
+    position: relative;
+    width: 40%;
+}
+
+.search-input-wrapper i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-light);
+}
+
+#hospitalSearchInput {
+    width: 100%;
+    padding: 10px 15px 10px 40px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.hospital-results-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.hospital-list-container {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    height: 65vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.hospital-list-container h3 {
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+    color: var(--text-color);
+}
+
+.hospital-list {
+    overflow-y: auto;
+    flex-grow: 1;
+}
+
+.hospital-card {
+    padding: 15px;
+    border-bottom: 1px solid #f0f0f0;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.hospital-card:last-child {
+    border-bottom: none;
+}
+
+.hospital-card:hover {
+    background-color: #f8f9fa;
+}
+
+.hospital-card h4 {
+    font-size: 16px;
+    color: var(--dark-primary);
+    margin-bottom: 5px;
+}
+
+.hospital-card p {
+    font-size: 14px;
+    color: var(--text-light);
+    margin-bottom: 10px;
+}
+
+.hospital-tags {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.hospital-tags span {
+    background-color: #e0f2f1;
+    color: var(--primary-color);
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.hospital-card .distance {
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+}
+
+.map-container {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.map-container h3 {
+    margin-bottom: 15px;
+}
+
+.map-container img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 1px solid #eee;
+}
+
+/* --- Support Page Styles --- */
+
+.support-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 25px;
+}
+
+.card.contact-info-card, .card.contact-form-card {
+    margin-bottom: 25px;
+}
+
+.contact-info-card h3, .contact-form-card h3, .faq-container h3 {
+    margin-bottom: 20px;
+    color: var(--text-color);
+}
+
+.contact-info-card ul {
+    list-style: none;
+}
+
+.contact-info-card li {
+    display: flex;
+    align-items: center;
+    color: var(--text-light);
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+.contact-info-card li i {
+    color: var(--primary-color);
+    margin-right: 15px;
+    width: 20px;
+    text-align: center;
+}
+
+/* --- Support Page: Chat Bot Styles --- */
+
+.chat-bot-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-window {
+    height: 300px;
+    background-color: #f0f4f8;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 15px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.chat-message {
+    display: flex;
+    align-items: flex-end;
+    max-width: 80%;
+}
+
+.bot-message {
+    align-self: flex-start;
+}
+
+.user-message {
+    align-self: flex-end;
+}
+
+.bot-avatar {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.message-bubble {
+    padding: 10px 15px;
+    border-radius: 18px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.bot-message .message-bubble {
+    background-color: #fff;
+    color: var(--text-color);
+    border: 1px solid #eee;
+}
+
+.user-message .message-bubble {
+    background-color: var(--dark-primary);
+    color: #fff;
+}
+
+.chat-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.chat-option-btn {
+    background: none;
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+    padding: 8px 12px;
+    border-radius: 16px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.chat-option-btn:hover {
+    background: var(--primary-color);
+    color: #fff;
+}
+
+.chat-option-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* chat end*/
+
+.faq-container {
+    padding: 25px;
+}
+
+.faq-item {
+    border-bottom: 1px solid #eee;
+    padding: 15px 0;
+}
+.faq-item:last-child {
+    border-bottom: none;
+}
+
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--text-color);
+    font-size: 16px;
+}
+
+.faq-question i {
+    transition: transform 0.3s ease;
+}
+
+.faq-question.active i {
+    transform: rotate(180deg);
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-in-out;
+    color: var(--text-light);
+    padding-right: 20px;
+}
+
+.faq-answer p {
+    padding-top: 10px;
+}
+
+
+/* --- Doctor Dashboard Styles --- */
+
+.doctor-dashboard-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.appointments-list-card,
+.patient-search-card {
+    padding: 25px;
+}
+
+.appointments-list-card h3,
+.patient-search-card h3 {
+    margin-bottom: 20px;
+    color: var(--text-color);
+}
+
+.appointment-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.appointment-item {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+.appointment-item:hover {
+    background-color: #f8f9fa;
+}
+
+.appointment-item img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+
+.appointment-item .appointment-details {
+    flex-grow: 1;
+}
+
+.appointment-details h4 {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.appointment-details p {
+    font-size: 13px;
+    color: var(--text-light);
+}
+
+.view-patient-btn {
+    background-color: #e0f2f1;
+    color: var(--primary-color);
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.patient-search-card p {
+    color: var(--text-light);
+    margin-bottom: 20px;
+}
+
+.patient-search-card .search-input-wrapper {
+    position: relative;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.patient-search-card #patientSearchInput {
+    width: 100%;
+    padding: 12px 15px 12px 40px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+/* --- Schemes Page Styles --- */
+
+.schemes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 25px;
+}
+
+.scheme-card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+    border-top: 4px solid var(--primary-color);
+    position: relative;
+    overflow: hidden;
+}
+
+.scheme-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.scheme-header img {
+    height: 40px;
+    width: 40px;
+}
+
+.scheme-header h3 {
+    color: var(--text-color);
+    font-size: 18px;
+}
+
+.scheme-description {
+    color: var(--text-light);
+    margin-bottom: 20px;
+    flex-grow: 1; /* Pushes details and actions down */
+}
+
+.scheme-details h4 {
+    font-weight: 600;
+    color: var(--text-color);
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.benefits-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.benefits-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text-light);
+    margin-bottom: 8px;
+}
+
+.benefits-list li i {
+    color: #4CAF50; /* Green checkmark */
+}
+
+.scheme-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+    border-top: 1px solid #f0f0f0;
+    padding-top: 20px;
+}
+
+.scheme-actions .btn-primary, .scheme-actions .btn-secondary {
+    flex-grow: 1;
+    text-align: center;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: var(--primary-color);
+    color: #fff;
+}
+.btn-primary:hover {
+    background: var(--dark-primary);
+}
+
+.btn-secondary {
+    background: #e0f2f1;
+    color: var(--dark-primary);
+}
+.btn-secondary:hover {
+    background: #b2dfdb;
+}
+
+.scheme-tag {
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 5px 15px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #fff;
+    border-bottom-left-radius: 10px;
+}
+
+.state-scheme {
+    background-color: #f57c00; /* Orange for state */
+}
+
+.national-scheme {
+    background-color: #1e88e5; /* Blue for national */
+}
+
+/* --- Patient Record View Styles --- */
+
+.patient-banner {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.patient-banner .patient-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+.patient-banner .patient-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.patient-banner .patient-info {
+    flex-grow: 1;
+}
+
+.patient-info h2 {
+    color: var(--text-color);
+    margin: 0;
+}
+.patient-info p {
+    color: var(--text-light);
+    margin: 4px 0 8px 0;
+}
+
+.patient-info .patient-meta {
+    display: flex;
+    gap: 20px;
+    color: var(--text-color);
+}
+.patient-meta span i {
+    color: var(--primary-color);
+    margin-right: 8px;
+}
+
+.patient-vitals {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.vital-item {
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: var(--shadow);
+}
+.vital-item span {
+    display: block;
+    font-size: 14px;
+    color: var(--text-light);
+}
+.vital-item strong {
+    display: block;
+    font-size: 20px;
+    color: var(--text-color);
+}
+.vital-item.alert strong {
+    color: #d32f2f; /* Red for alert */
+}
+
+.patient-records-main {
+    padding: 0;
+}
+.record-tabs {
+    display: flex;
+    padding: 15px 25px;
+    border-bottom: 1px solid #eee;
+}
+.record-tabs .tab-btn {
+    padding: 10px 20px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--text-light);
+    position: relative;
+}
+.record-tabs .tab-btn.active {
+    color: var(--primary-color);
+}
+.record-tabs .tab-btn.active::after {
+    content: '';
+    position: absolute;
+    bottom: -16px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: var(--primary-color);
+}
+
+.patient-records-main .tab-content {
+    padding: 25px;
+}
+
+/* Timeline Styles */
+.timeline-list {
+    list-style: none;
+    position: relative;
+    padding-left: 30px;
+}
+.timeline-list::before {
+    content: '';
+    position: absolute;
+    left: 8px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: #e0f2f1;
+}
+.timeline-item {
+    position: relative;
+    margin-bottom: 25px;
+}
+.timeline-icon {
+    position: absolute;
+    left: -30px;
+    top: 0;
+    width: 35px;
+    height: 35px;
+    background: var(--primary-color);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid #e0f2f1;
+}
+.timeline-content h4 {
+    font-weight: 600;
+}
+.timeline-content p {
+    color: var(--text-light);
+}
+.timeline-date {
+    font-size: 12px;
+    color: var(--text-light);
+    font-weight: 500;
+}
+
+/* Notes Styles */
+.notes-container {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 25px;
+}
+.add-note-form textarea {
+    width: 100%;
+    height: 150px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+.note-item {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+.note-item p { margin-bottom: 10px; }
+.note-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: var(--text-light);
+    font-style: italic;
+}
+
+
+/* --- Login Page Role Selector Styles --- */
+
+.role-selector {
+    display: flex;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 25px;
+}
+
+.role-btn {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    background-color: #f8f9fa;
+    color: var(--text-light);
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.role-btn.active {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+.role-btn:not(.active):hover {
+    background-color: #e9ecef;
+}
+
+/* --- Quick Action Card Links --- */
+.action-card-link {
+    text-decoration: none;
+}
+/* --- Doctor Dashboard Appointment Links --- */
+.appointment-link {
+    text-decoration: none;
+    color: inherit; /* This makes the text color same as normal */
+    display: block; /* Ensures the link takes up the full space */
+}

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Arogya Sparsham</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body class="dashboard-layout">
+
+    <div class="sidebar">
+        <div class="logo">
+            <h2>Arogya S.</h2>
+        </div>
+        <ul class="nav-menu">
+            <li class="active"><a href="dashboard.html"><i class="fas fa-tachometer-alt"></i><span>Dashboard</span></a></li>
+            <li><a href="profile.html"><i class="fas fa-user"></i><span>Profile</span></a></li>
+            <li><a href="records.html"><i class="fas fa-file-medical"></i><span>My Records</span></a></li>
+            <li><a href="find-hospital.html"><i class="fas fa-hospital"></i><span>Find Hospital</span></a></li>
+            <li><a href="schemes.html"><i class="fas fa-hands-helping"></i><span>Schemes</span></a></li>
+            <li><a href="support.html"><i class="fas fa-life-ring"></i><span>Support</span></a></li>
+        </ul>
+        <div class="logout">
+             <a href="login.html"><i class="fas fa-sign-out-alt"></i><span>Logout</span></a>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <div class="header-title">
+                <h1 id="greeting">Good Morning,</h1>
+                <p id="user-name">Guest!</p>
+            </div>
+            <div class="user-info">
+                <i class="fas fa-bell"></i>
+                <img src="https://i.pravatar.cc/150?img=12" alt="User Avatar">
+            </div>
+        </header>
+
+        <main>
+            <div class="card-container">
+                <div class="card summary-card">
+                    <div class="card-icon" style="background-color: #e0f7fa;">
+                        <i class="fas fa-calendar-check" style="color: #00796b;"></i>
+                    </div>
+                    <div class="card-text">
+                        <h3>Upcoming Appointment</h3>
+                        <p>Sept 25, 2025</p>
+                    </div>
+                </div>
+                <div class="card summary-card">
+                    <div class="card-icon" style="background-color: #fff3e0;">
+                        <i class="fas fa-file-waveform" style="color: #f57c00;"></i>
+                    </div>
+                    <div class="card-text">
+                        <h3>Records Uploaded</h3>
+                        <p>12 Files</p>
+                    </div>
+                </div>
+                 <div class="card summary-card">
+                    <div class="card-icon" style="background-color: #e8eaf6;">
+                        <i class="fas fa-heart-pulse" style="color: #3f51b5;"></i>
+                    </div>
+                    <div class="card-text">
+                        <h3>Last Check-up</h3>
+                        <p>6 months ago</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quick-actions">
+                <h2>Quick Actions</h2>
+                <div class="actions-container">
+                    <a href="records.html" class="action-card-link">
+                        <div class="action-card">
+                            <i class="fas fa-folder-open"></i>
+                            <p>View My Records</p>
+                        </div>
+                    </a>
+                     <a href="find-hospital.html" class="action-card-link">
+                        <div class="action-card">
+                            <i class="fas fa-search-location"></i>
+                            <p>Find a Hospital</p>
+                        </div>
+                    </a>
+                    <a href="records.html" class="action-card-link">
+                        <div class="action-card">
+                            <i class="fas fa-upload"></i>
+                            <p>Upload Document</p>
+                        </div>
+                    </a>
+                    <a href="#" class="action-card-link">
+                        <div class="action-card sos">
+                            <i class="fas fa-briefcase-medical"></i>
+                            <p>Emergency Info</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="recent-activity">
+                 <h2>Recent Activity</h2>
+                 <ul>
+                     <li>
+                         <div class="activity-icon"><i class="fas fa-prescription-bottle"></i></div>
+                         <div class="activity-details">
+                             <p><strong>New Prescription Added:</strong> Paracetamol</p>
+                             <span>Today, 11:30 AM</span>
+                         </div>
+                     </li>
+                      <li>
+                         <div class="activity-icon"><i class="fas fa-vial"></i></div>
+                         <div class="activity-details">
+                             <p><strong>Blood Test Results:</strong> Normal</p>
+                             <span>Yesterday, 4:00 PM</span>
+                         </div>
+                     </li>
+                 </ul>
+            </div>
+        </main>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

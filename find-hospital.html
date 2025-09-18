@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Hospital - Arogya Sparsham</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body class="dashboard-layout">
+
+    <div class="sidebar">
+        <div class="logo">
+            <h2>Arogya S.</h2>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="dashboard.html"><i class="fas fa-tachometer-alt"></i><span>Dashboard</span></a></li>
+            <li><a href="profile.html"><i class="fas fa-user"></i><span>Profile</span></a></li>
+            <li><a href="records.html"><i class="fas fa-file-medical"></i><span>My Records</span></a></li>
+            <li class="active"><a href="find-hospital.html"><i class="fas fa-hospital"></i><span>Find Hospital</span></a></li>
+            <li><a href="schemes.html"><i class="fas fa-hands-helping"></i><span>Schemes</span></a></li>
+            <li><a href="support.html"><i class="fas fa-life-ring"></i><span>Support</span></a></li>
+        </ul>
+        <div class="logout">
+             <a href="login.html"><i class="fas fa-sign-out-alt"></i><span>Logout</span></a>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <div class="header-title">
+                <h1>Find a Hospital</h1>
+                <p>Search for hospitals and clinics near you in Kerala.</p>
+            </div>
+             <div class="user-info">
+                <i class="fas fa-bell"></i>
+                <img src="https://i.pravatar.cc/150?img=12" alt="User Avatar">
+            </div>
+        </header>
+
+        <main class="find-hospital-content">
+            <div class="search-bar-container">
+                <div class="search-input-wrapper">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="hospitalSearchInput" placeholder="Enter city or area (e.g., Ernakulam)">
+                </div>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="govt">Government</button>
+                    <button class="filter-btn" data-filter="private">Private</button>
+                    <button class="filter-btn" data-filter="emergency">24/7 Emergency</button>
+                </div>
+            </div>
+            
+            <div class="hospital-results-grid">
+                <div class="hospital-list-container">
+                    <h3 id="results-count">Showing 5 Hospitals</h3>
+                    <div id="hospital-list" class="hospital-list">
+                        </div>
+                </div>
+
+                <div class="map-container">
+                    <h3>Map View</h3>
+                    <img src="https://i.ibb.co/6P7D4fX/map-placeholder.png" alt="Map of Kerala with hospital locations">
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

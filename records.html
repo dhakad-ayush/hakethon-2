@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Records - Arogya Sparsham</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body class="dashboard-layout">
+
+    <div class="sidebar">
+        <div class="logo">
+            <h2>Arogya S.</h2>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="dashboard.html"><i class="fas fa-tachometer-alt"></i><span>Dashboard</span></a></li>
+            <li><a href="profile.html"><i class="fas fa-user"></i><span>Profile</span></a></li>
+            <li class="active"><a href="records.html"><i class="fas fa-file-medical"></i><span>My Records</span></a></li>
+            <li><a href="find-hospital.html"><i class="fas fa-hospital"></i><span>Find Hospital</span></a></li>
+            <li><a href="schemes.html"><i class="fas fa-hands-helping"></i><span>Schemes</span></a></li>
+            <li><a href="support.html"><i class="fas fa-life-ring"></i><span>Support</span></a></li>
+        </ul>
+        <div class="logout">
+             <a href="login.html"><i class="fas fa-sign-out-alt"></i><span>Logout</span></a>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <div class="header-title">
+                <h1>My Health Records</h1>
+                <p>View, manage, and share your medical documents securely.</p>
+            </div>
+            <div class="user-info">
+                <i class="fas fa-bell"></i>
+                <img src="https://i.pravatar.cc/150?img=12" alt="User Avatar">
+            </div>
+        </header>
+
+        <main class="records-content">
+            <div class="records-header">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="prescription">Prescriptions</button>
+                    <button class="filter-btn" data-filter="report">Lab Reports</button>
+                    <button class="filter-btn" data-filter="bill">Bills</button>
+                </div>
+                <div class="search-and-add">
+                    <input type="text" id="searchInput" placeholder="Search records...">
+                    <button class="add-new-btn"><i class="fas fa-plus"></i> Upload Record</button>
+                </div>
+            </div>
+
+            <div class="record-list">
+                <div class="record-item" data-category="prescription">
+                    <div class="record-icon"><i class="fas fa-prescription-bottle-alt"></i></div>
+                    <div class="record-details">
+                        <h4>Dr. Sharma's Prescription</h4>
+                        <p>General Checkup</p>
+                    </div>
+                    <div class="record-date">Sep 18, 2025</div>
+                    <div class="record-actions">
+                        <button class="view-btn"><i class="fas fa-eye"></i> View</button>
+                        <button class="download-btn"><i class="fas fa-download"></i></button>
+                    </div>
+                </div>
+
+                <div class="record-item" data-category="report">
+                    <div class="record-icon"><i class="fas fa-vial"></i></div>
+                    <div class="record-details">
+                        <h4>Blood Test Report</h4>
+                        <p>Apollo Diagnostics</p>
+                    </div>
+                    <div class="record-date">Sep 17, 2025</div>
+                    <div class="record-actions">
+                        <button class="view-btn"><i class="fas fa-eye"></i> View</button>
+                        <button class="download-btn"><i class="fas fa-download"></i></button>
+                    </div>
+                </div>
+
+                <div class="record-item" data-category="bill">
+                    <div class="record-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+                    <div class="record-details">
+                        <h4>Pharmacy Bill</h4>
+                        <p>MedPlus Pharmacy</p>
+                    </div>
+                    <div class="record-date">Sep 18, 2025</div>
+                    <div class="record-actions">
+                        <button class="view-btn"><i class="fas fa-eye"></i> View</button>
+                        <button class="download-btn"><i class="fas fa-download"></i></button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div id="recordModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Record Preview</h2>
+            <img id="recordImage" src="https://i.ibb.co/6yL5QxW/prescription-placeholder.png" alt="Record Image" style="width:100%;">
+        </div>
+    </div>
+
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
